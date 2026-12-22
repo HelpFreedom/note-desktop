@@ -2,6 +2,13 @@
 
 [Русская версия](README.md)
 
+<p>
+  <a href="https://www.youtube.com/@Black_Triangle"><img src=".github/channels/youtube.svg" alt="YouTube · Black Triangle" width="132" height="36"></a>
+  <a href="https://t.me/black_triangle_tg"><img src=".github/channels/telegram.svg" alt="Telegram · Black Triangle" width="132" height="36"></a>
+  <a href="https://max.ru/black_triangle_tg"><img src=".github/channels/max.svg" alt="MAX · Black Triangle" width="132" height="36"></a>
+  <a href="https://vkvideo.ru/@club236684424"><img src=".github/channels/vk-video-en.svg" alt="VK Video · Black Triangle" width="132" height="36"></a>
+</p>
+
 A Telegram-style desktop notes app built with **PySide6 / Qt 6** (Python 3.11).
 Folders work like chats, notes like messages: a narrow folder column on the left,
 a wide message feed on the right with an input box at the bottom.

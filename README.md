@@ -4,6 +4,13 @@
 
 ![License: GPL v3](https://img.shields.io/badge/license-GPLv3-blue.svg)
 
+<p>
+  <a href="https://www.youtube.com/@Black_Triangle"><img src=".github/channels/youtube.svg" alt="YouTube · Чёрный Треугольник" width="132" height="36"></a>
+  <a href="https://t.me/black_triangle_tg"><img src=".github/channels/telegram.svg" alt="Telegram · Чёрный Треугольник" width="132" height="36"></a>
+  <a href="https://max.ru/black_triangle_tg"><img src=".github/channels/max.svg" alt="MAX · Чёрный Треугольник" width="132" height="36"></a>
+  <a href="https://vkvideo.ru/@club236684424"><img src=".github/channels/vk-video.svg" alt="VK Видео · Чёрный Треугольник" width="132" height="36"></a>
+</p>
+
 Поддержать меня можно на Boosty: https://boosty.to/triangle_black/
 
 ![screenshot](promo.png)
